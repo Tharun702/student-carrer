@@ -1,0 +1,351 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-left: 0px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 18px 50px -10px;
+   
+}
+.navbar img{
+    margin-left: 30px;
+}
+.navbar-links{
+    display: flex;
+    column-gap: 30px;
+}
+.navbar-links a{
+    text-decoration: none;
+    color:#1F2937;
+    font-size: 20px;
+
+}
+.navbar-links a:hover{
+    color: #60A5FA;
+}
+.navbar-links button{
+    padding:6px 15px;
+    border:1px solid black;
+    background:white;
+    cursor:pointer;
+     background-color: #60A5FA;
+    border-radius: 10px;
+    margin-right: 30px;
+}
+.navbar-links button:hover{
+    background-color: #2563EB;
+   
+}
+
+
+
+
+
+/* home.html */
+
+.navbar-home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    position:static
+
+    
+}
+.navbar-home img{
+    margin-left: 50px;
+    padding: 10px;
+}
+.navbar-home-links{
+    display: flex;
+    column-gap:50px;
+    margin-right: 80px;
+    font-size: 20px;
+}
+.navbar-home-links a{
+    text-decoration: none;
+    color:black;
+    
+}
+.navbar-home-links a:hover{
+    color: #2563EB;
+}
+.navbar-home-toggle{
+    display: none;
+}
+/*side nav bar*/
+.side-navbar-home{
+    background-color: #ffffff;
+    width: 100%;
+    position: fixed;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+    display: none;
+
+}
+.side-navbar-home-links{
+    display: flex;
+    justify-content: space-around;
+
+}
+.side-navbar-home-links a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    
+}
+.side-navbar-home-links a:hover{
+    color: #2563EB;
+}
+
+.register-home{
+    width: 1100px;
+    height: 300px;
+    background-color: rgb(243, 244, 245);
+    margin-left: 150px;
+    border-radius: 20px;
+    margin-top: 50px;
+    padding: 30px;
+    margin-top: 10;
+}
+.register-home h1{
+    margin-top: 30px;
+    margin-left: 100px;
+    font-size: 50px;
+}
+.register-home h4{
+    margin-left: 100px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.register-home button{
+    padding: 30px;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left: 100px;
+    border-radius: 20px;
+    background-color:#1d232c;
+    color: wheat;
+    cursor: pointer;
+
+}
+.login-home{
+   
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.login-home img{
+    width: 100%;
+    height: auto;
+}
+.login-home h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-100%, -500%);
+    color:black;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: rgb(9, 51, 72);
+    font-family:unset;
+
+}
+
+.login-home h3{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-130%, -650%);
+    color:black;
+    font-size: 20px;
+    font-weight:lighter;
+      color: rgb(9, 51, 72);
+    font-family:unset;
+
+
+
+
+}
+
+.login-home h2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-123%, -350%);
+    color:black;
+    font-size: 30px;
+    font-weight: bold;
+      color: rgb(9, 51, 72);
+    font-family:unset;
+
+}
+.login-home button{
+     position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-303%, -100%);
+    color:black;
+    font-size: 30px;
+    font-weight: bold;
+      color: rgb(9, 51, 72);
+    font-family:unset;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: green;
+    color: aliceblue;
+    cursor: pointer;
+
+}
+
+.register-index{
+    width: 1200px;
+    height: 250px;
+    background-color:#d6d4d4;
+    padding: 30px;
+    margin-left: 110px;
+    text-align:left;
+    margin-top: 20px;
+    
+}
+.register-index h1{
+    font-size: 40px;
+}
+.bar{
+    width: 350px;
+    height: 10px;
+    background-color: #2563EB;
+}
+.register-index h4{
+    margin-top: 20px;
+    color:#1d232c;
+}
+.register-index button{
+    margin-top: 30px;
+    padding: 10px;
+
+}
+.register-index button {
+    text-align: center;
+    cursor: pointer;
+    background-color: orange;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 10px;
+    color: white;
+}
+.login-popup-overlay{
+    background-color: #938888;
+    opacity: 0.8;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: none;
+}
+.popup-box{
+    background-color:white;
+    width: 40%;
+    padding: 50px;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    z-index: 1;
+    display: none;
+}
+.popup-box input{
+    width: 70%;
+    margin: 10px;
+    padding: 10px;
+    border: solid 2px ;
+}
+.popup-box button{
+    display: block;
+    margin-left: 10px;
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: solid black 2px;
+    background-color: #2563EB;
+    color: white;
+}
+
+
+.sign-popup-overlay{
+    background-color: #938888;
+    opacity: 0.8;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: none;
+}
+.popup-box2{
+    background-color:white;
+    width: 40%;
+    padding: 50px;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    z-index: 1;
+    display: none;
+}
+.popup-box2 input{
+    width: 70%;
+    margin: 10px;
+    padding: 10px;
+    border: solid 2px ;
+}
+.popup-box2 button{
+    display: block;
+    margin-left: 10px;
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: solid black 2px;
+    background-color: #2563EB;
+    color: white;
+}
+/* .index-overlay{
+     background-color:white;
+    /* opacity: 0.8; */
+    /* position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+
+} */ 
+
+
+/*media query */
+@media screen and (max-width:700px){
+
+.navbar-home-toggle{
+    display:block;
+}
+.navbar-home-link{
+    display: none;
+}
+
+}
